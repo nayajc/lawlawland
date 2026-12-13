@@ -1,7 +1,7 @@
 import { documentToReactComponents } from '@contentful/rich-text-react-renderer';
 import { BLOCKS, INLINES, MARKS } from '@contentful/rich-text-types';
 import type { Document } from '@contentful/rich-text-types';
-import Image from 'next/image';
+import Image from '@/components/common/ContentfulImage';
 
 const renderOptions = {
   renderMark: {

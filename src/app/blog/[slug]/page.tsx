@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import Image from 'next/image';
+import Image from '@/components/common/ContentfulImage';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import { getBlogPostBySlug, getAllBlogPostSlugs } from '@/lib/contentful/client';

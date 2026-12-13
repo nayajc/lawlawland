@@ -1,5 +1,5 @@
 import { notFound, permanentRedirect } from 'next/navigation';
-import Image from 'next/image';
+import Image from '@/components/common/ContentfulImage';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ArrowLeft, ArrowRight, MessageCircle } from 'lucide-react';
