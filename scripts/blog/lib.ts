@@ -44,7 +44,8 @@ export function loadPosts(): PostSource[] {
 function autoSchedule(file: string): string {
   const n = Number(file.match(/^(\d+)-/)?.[1]);
   if (!n || n < 11) throw new Error(`${file}: AUTO 일정은 11번 이상 파일만 지원`);
-  const k = n - 11;
+  // 61~66번은 날짜를 직접 지정했으므로, 67번부터는 그 6칸을 건너뛰지 않고 2027-05-03(월)부터 이어서 배정
+  const k = n >= 67 ? n - 17 : n - 11;
   const d = new Date(Date.UTC(2026, 10, 9 + Math.floor(k / 2) * 7 + (k % 2) * 3));
   return `${d.toISOString().slice(0, 10)}T09:00+09:00`;
 }
